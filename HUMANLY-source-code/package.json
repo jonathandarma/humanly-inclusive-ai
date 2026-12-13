@@ -1,0 +1,11 @@
+{
+  "name": "humanly-preview",
+  "version": "0.2.0",
+  "private": true,
+  "description": "HUMANLY local UI preview and production service foundations",
+  "scripts": {
+    "test": "node --test",
+    "test:preview": "node --test tests/*.test.mjs",
+    "preview": "node scripts/preview.mjs"
+  }
+}
